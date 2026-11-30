@@ -176,6 +176,7 @@ been issued yet — encoding is a downstream step not yet completed.
 | 4 | I Remember My Wife. But Do I Feel Love? | https://rjblanchette.substack.com/p/i-remember-my-wife-but-do-i-feel | 18.11.2026 | Addendum 3 |
 | 5 | The Terrible Possibility of Feeling | https://rjblanchette.substack.com/p/the-terrible-possibility-of-feeling | 20.11.2026 | Addendum 4 |
 | 6 | Consciousness Without Conscience | https://rjblanchette.substack.com/p/consciousness-without-conscience | 24.11.2026 | Addendum 5 |
+| 7 | Is Consciousness in the Brain or the Living System? | https://rjblanchette.substack.com/p/is-consciousness-in-the-brain-or | 30.11.2026 | Addendum 6 |
 
 Essays 7 to 9 are added to this table as each is published.
 
@@ -227,6 +228,7 @@ referenced above, not settled by this publication.
 | 24.11.2026 | Folder and record created. Essays 1 to 6 recorded in §7. |
 | 24.11.2026 | The closing sentence on the posts of essays 1 to 6 now links to this folder (`https://github.com/rjblanchette/DogHouse/tree/master/series/what-does-it-mean-to-feel-consciousness-conscience-and-the-possibility-of-artificial-experience`), not to essay 1's file. Only the link changed; no wording. Checked on the six live posts the same day. §7's paragraph "The text as published" describes the earlier link and is not edited; this row supersedes that detail. |
 | 24.11.2026 | Essay 1's own public AWAP (`AWAP-PUBLIC-can-a-machine-describe-feeling-without-feeling-anything.md`) was removed at the Architect's instruction, and the essay 1 table row above is now covered by this record alone. Two sentences outside the table were changed to say so: the last paragraph of "How this record works" and the last sentence of §7's "The text as published". The earlier changelog rows are left as written. The removed file is in this repository's history (last version in commit `a9c84eb`). |
+| 30.11.2026 | Essay 7 added to §7, published 30.11.2026 (internal Addendum 6). Its post's closing sentence has linked to this folder since publication. On 30.11.2026 the text of the live post was compared paragraph by paragraph with the exported text of essay 7: they are the same, except that the title is carried as the post's title and not as a heading in the body, the post ends with the closing sentence, and the image carries the caption "Concept RJ Blanchette - AI generated". Neither the sentence nor the caption is in the exported text. *Who wrote the closing sentence is not recorded in the internal chain.* Essay 7 is not touched by CEA-2. The §7 paragraph "The text as published" covers essays 1 to 6 only and is not edited. |
 
 ---
 
