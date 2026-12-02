@@ -53,6 +53,7 @@ presence here                  ⇏  the canonical AWAP itself
 | the-terrible-possibility-of-feeling | The Terrible Possibility of Feeling (Essay 5 of 9 — *What Does It Mean to Feel?*) | https://rjblanchette.substack.com/p/the-terrible-possibility-of-feeling | 2026-11-10 | `series/what-does-it-mean-to-feel-consciousness-conscience-and-the-possibility-of-artificial-experience/README.md` | **Published 20.11.2026** |
 | consciousness-without-conscience | Consciousness Without Conscience (Essay 6 of 9 — *What Does It Mean to Feel?*) | https://rjblanchette.substack.com/p/consciousness-without-conscience | 2026-11-10 | `series/what-does-it-mean-to-feel-consciousness-conscience-and-the-possibility-of-artificial-experience/README.md` | **Published 24.11.2026** |
 | is-consciousness-in-the-brain-or | Is Consciousness in the Brain or the Living System? (Essay 7 of 9 — *What Does It Mean to Feel?*) | https://rjblanchette.substack.com/p/is-consciousness-in-the-brain-or | 2026-11-10 | `series/what-does-it-mean-to-feel-consciousness-conscience-and-the-possibility-of-artificial-experience/README.md` | **Published 30.11.2026** |
+| could-a-non-organic-being-actually | Could a Non-Organic Being Actually Feel? (Essay 8 of 9 — *What Does It Mean to Feel?*) | https://rjblanchette.substack.com/p/could-a-non-organic-being-actually | 2026-11-10 | `series/what-does-it-mean-to-feel-consciousness-conscience-and-the-possibility-of-artificial-experience/README.md` | **Published 02.12.2026** |
 | pacing-the-frontier-the-structural | Pacing the Frontier: The Structural Limits of Human Control | https://rjblanchette.substack.com/p/pacing-the-frontier-the-structural | 2026-11-30 | `AWAP-PUBLIC-pacing-the-frontier-the-structural.md` | **Published 30.11.2026** |
 | the-authorized-apocalypse | The Authorized Apocalypse (novel, English edition) | https://www.amazon.com/dp/B0HDPDM539 | 2026-08-06 | `AWAP-PUBLIC-the-authorized-apocalypse.md` | **Published 10.08.2026** |
 | lapocalypse-autorisee | L'Apocalypse Autorisée (novel, French edition of the same work) | https://www.amazon.fr/dp/B0HCYJ4Q8F | 2026-08-06 | `AWAP-PUBLIC-the-authorized-apocalypse.md` | **Published 10.08.2026** |
@@ -120,7 +121,7 @@ public AWAPs on file                               7 -- 21.08.2026, 05.09.2026, 
 first off-series work entered                      YES -- 05.09.2026
 first non-SubStack work entered                    YES -- 26.11.2026 (the-authorized-apocalypse; a novel, two editions)
 first series-article (non-off-series) since 001     YES -- 10.11.2026 (can-a-machine-describe-feeling-without-feeling-anything)
-articles live on Substack                          12 -- why-i-keep-a-record, surplus-after-attribution, traceability-is-not-authority, essays 1 to 7 of the series, authority-scarcity, pacing-the-frontier-the-structural
+articles live on Substack                          13 -- why-i-keep-a-record, surplus-after-attribution, traceability-is-not-authority, essays 1 to 8 of the series, authority-scarcity, pacing-the-frontier-the-structural
 ```
 
 **Correction, 24.11.2026.** The "articles live on Substack" line above omitted essays 2 to 5 of the series (live from 13.11.2026 to 20.11.2026) and, before this change, essay 6 (24.11.2026). It now lists all ten posts live.
